@@ -1,2 +1,2 @@
 ﻿symbol,score,price,pct_change_24h_bars,volume_spike,volume_ratio,bb_squeeze,bandwidth_pct,golden_cross,rsi,rsi_rebound
-BTCUSDT,1,49418.3,1.12,False,0.31,False,6.96,False,18.1,True
+BTCUSDT,1,49293.21,-3.38,False,0.32,False,6.79,False,21.6,True
